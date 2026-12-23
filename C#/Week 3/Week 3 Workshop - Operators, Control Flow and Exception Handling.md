@@ -583,7 +583,7 @@ printf '20\n4\n' | dotnet run --project OperatorsAndControlFlow/OperatorsAndCont
 | `CS0165` | `grade` read before all branches assign it | Use `if` / `else if` / `else` so every path assigns `grade` |
 | Wrong `if` result | Semicolon after `if (...)` | Remove the semicolon |
 | Wrong total | `total` reset inside the `foreach` | Initialise `total = 0` once, before the loop |
-| `dotnet : command not found` | .NET SDK not on `PATH` | Install the SDK from [CSharp-DotNet-Setup.md](../Week%201/CSharp-DotNet-Setup.md) and reopen the terminal |
+| `dotnet : command not found` | .NET SDK not on `PATH` | Install the SDK from [CSharp-DotNet-Setup.md](../Week-1/CSharp-DotNet-Setup.md) and reopen the terminal |
 
 ---
 

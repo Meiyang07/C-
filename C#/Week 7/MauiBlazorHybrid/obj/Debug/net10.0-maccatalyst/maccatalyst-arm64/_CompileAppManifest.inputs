@@ -1,0 +1,23 @@
+AppBundleName=MauiBlazorHybrid
+ApplicationDisplayVersion=1.0
+ApplicationId=com.companyname.mauiblazorhybrid
+ApplicationTitle=MauiBlazorHybrid
+ApplicationVersion=1
+AppManifest=Platforms/MacCatalyst/Info.plist
+CompiledAppManifest=obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/AppManifest.plist
+DefaultSdkVersion=27.3
+FontFilesToRegister=
+GenerateApplicationManifest=true
+IsAppExtension=false
+MinSupportedOSPlatformVersion=15.0
+PartialAppManifests=obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/resizetizer/f/MauiInfo.plist
+ProjectDir=/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid
+ResourcePrefix=Platforms/MacCatalyst/Resources
+ResourceRules=
+SdkIsSimulator=false
+SdkVersion=27.3
+SupportedOSPlatformVersion=17.0
+TargetArchitectures=ARM64
+TargetFrameworkMoniker=.NETCoreApp,Version=v10.0,Profile=maccatalyst
+Validate=true
+ValidateSceneManifest=true

@@ -1,0 +1,15 @@
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.deps.json
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.runtimeconfig.json
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.dll
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.pdb
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.AssemblyInfoInputs.cache
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.AssemblyInfo.cs
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.csproj.CoreCompileInputs.cache
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.sourcelink.json
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.dll
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/refint/DelegatesAndLINQ.dll
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.pdb
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.genruntimeconfig.cache
+/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/ref/DelegatesAndLINQ.dll

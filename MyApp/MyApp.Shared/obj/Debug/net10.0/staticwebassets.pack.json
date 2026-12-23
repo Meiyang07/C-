@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/projectbundle/MyApp.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets/MyApp.Shared.9ij7zmuslo.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "obj/Debug/net10.0/staticwebassets/msbuild.MyApp.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0/staticwebassets/msbuild.MyApp.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0/staticwebassets/msbuild.build.MyApp.Shared.props",
+      "PackagePath": "build\\MyApp.Shared.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0/staticwebassets/msbuild.buildMultiTargeting.MyApp.Shared.props",
+      "PackagePath": "buildMultiTargeting\\MyApp.Shared.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0/staticwebassets/msbuild.buildTransitive.MyApp.Shared.props",
+      "PackagePath": "buildTransitive\\MyApp.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

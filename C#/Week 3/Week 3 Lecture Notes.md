@@ -3,7 +3,7 @@
 **Module:** CS6004NI Application Development
 **Week 3 of:** C# 14 on .NET 10
 
-> **Toolchain note:** these notes assume the .NET 10 SDK and VS Code setup from [CSharp-DotNet-Setup.md](../Week%201/CSharp-DotNet-Setup.md). If you are translating from Java, keep [CSharp-Java-Syntax-Cheatsheet.md](../Week%201/CSharp-Java-Syntax-Cheatsheet.md) open beside this file. The worked project for this week is `OperatorsAndControlFlow/`, and the tasks are in [Week 3 Workshop - Operators, Control Flow and Exception Handling.md](Week%203%20Workshop%20-%20Operators,%20Control%20Flow%20and%20Exception%20Handling.md).
+> **Toolchain note:** these notes assume the .NET 10 SDK and VS Code setup from [CSharp-DotNet-Setup.md](../Week-1/CSharp-DotNet-Setup.md). If you are translating from Java, keep [CSharp-Java-Syntax-Cheatsheet.md](../Week-1/CSharp-Java-Syntax-Cheatsheet.md) open beside this file. The worked project for this week is `OperatorsAndControlFlow/`, and the tasks are in [Week 3 Workshop - Operators, Control Flow and Exception Handling.md](Week%203%20Workshop%20-%20Operators,%20Control%20Flow%20and%20Exception%20Handling.md).
 
 ---
 
@@ -877,7 +877,7 @@ A **warning** (such as `CS8600`) does not stop the build; an **error** does. Tre
 
 - [Previous week: Variables and Datatypes](../Week%202/Week%202%20Lecture%20Notes.md)
 - [Previous week: Workshop 2](../Week%202/Week%202%20Workshop%20-%20Variables%20and%20Datatypes.md)
-- [Week 1: C# / Java syntax cheatsheet](../Week%201/CSharp-Java-Syntax-Cheatsheet.md)
+- [Week 1: C# / Java syntax cheatsheet](../Week-1/CSharp-Java-Syntax-Cheatsheet.md)
 - [C# operators (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)
 - [Selection statements: if and switch (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements)
 - [Iteration statements: loops (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements)

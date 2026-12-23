@@ -1,0 +1,73 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/mayam/.nuget/packages/microsoft.aspnetcore.components.webview/10.0.0/staticwebassets/blazor.modules.json",
+      "PackagePath": "staticwebassets/_framework/blazor.modules.json"
+    },
+    {
+      "Id": "/Users/mayam/.nuget/packages/microsoft.aspnetcore.components.webview/10.0.0/staticwebassets/blazor.webview.js",
+      "PackagePath": "staticwebassets/_framework/blazor.webview.js"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/scopedcss/bundle/MauiBlazorHybrid.styles.css",
+      "PackagePath": "staticwebassets/MauiBlazorHybrid.styles.css"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/images/baboon.jpg",
+      "PackagePath": "staticwebassets/images/baboon.jpg"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/images/bluemonkey.jpg",
+      "PackagePath": "staticwebassets/images/bluemonkey.jpg"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/images/capuchin.jpg",
+      "PackagePath": "staticwebassets/images/capuchin.jpg"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/images/college.webp",
+      "PackagePath": "staticwebassets/images/college.webp"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/images/student1.jpg",
+      "PackagePath": "staticwebassets/images/student1.jpg"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.MauiBlazorHybrid.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.MauiBlazorHybrid.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.build.MauiBlazorHybrid.props",
+      "PackagePath": "build\\MauiBlazorHybrid.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.buildMultiTargeting.MauiBlazorHybrid.props",
+      "PackagePath": "buildMultiTargeting\\MauiBlazorHybrid.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.buildTransitive.MauiBlazorHybrid.props",
+      "PackagePath": "buildTransitive\\MauiBlazorHybrid.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

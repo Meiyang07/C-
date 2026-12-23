@@ -1,0 +1,82 @@
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.staticwebassets.runtime.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.staticwebassets.endpoints.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.deps.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.pdb
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/EmbeddedAttribute.cs
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/ValidatableTypeAttribute.cs
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.csproj.AssemblyReference.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.AssemblyInfoInputs.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.AssemblyInfo.cs
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.csproj.CoreCompileInputs.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.sourcelink.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/Layout/MainLayout.razor.rz.scp.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/Users/mayam/Downloads/C- 3/C#/Week 7/MauiBlazorHybrid/Components/Layout/NavMenu.razor.rz.scp.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/bundle/MyApp.Shared.styles.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/projectbundle/MyApp.Shared.bundle.scp.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/454jx1qs0o-{0}-evptw0k2no-evptw0k2no.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/r0cg0xva07-{0}-08mtdlppm0-08mtdlppm0.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/lsbm7vtpwk-{0}-ca434j9tb9-ca434j9tb9.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/zfwqbdpsd5-{0}-p0zla5qs0g-p0zla5qs0g.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/4yof00rsl1-{0}-p0zla5qs0g-p0zla5qs0g.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.build.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.development.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/swae.build.ex.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.MyApp.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.MyApp.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.build.MyApp.Shared.props
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.buildMultiTargeting.MyApp.Shared.props
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.buildTransitive.MyApp.Shared.props
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.pack.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/refint/MyApp.Shared.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.pdb
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Shared/obj/Debug/net10.0/ref/MyApp.Shared.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.staticwebassets.runtime.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.staticwebassets.endpoints.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.deps.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/bin/Debug/net10.0/MyApp.Shared.pdb
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/EmbeddedAttribute.cs
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/ValidatableTypeAttribute.cs
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.csproj.AssemblyReference.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.AssemblyInfoInputs.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.AssemblyInfo.cs
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.csproj.CoreCompileInputs.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.sourcelink.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/Layout/MainLayout.razor.rz.scp.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/Users/mayam/Downloads/C-/C#/Week 7/MauiBlazorHybrid/Components/Layout/NavMenu.razor.rz.scp.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/bundle/MyApp.Shared.styles.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/scopedcss/projectbundle/MyApp.Shared.bundle.scp.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/454jx1qs0o-{0}-evptw0k2no-evptw0k2no.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/r0cg0xva07-{0}-08mtdlppm0-08mtdlppm0.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/lsbm7vtpwk-{0}-ca434j9tb9-ca434j9tb9.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/zfwqbdpsd5-{0}-9ij7zmuslo-9ij7zmuslo.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/compressed/4yof00rsl1-{0}-9ij7zmuslo-9ij7zmuslo.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.build.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.development.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/swae.build.ex.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.MyApp.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.MyApp.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.build.MyApp.Shared.props
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.buildMultiTargeting.MyApp.Shared.props
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets/msbuild.buildTransitive.MyApp.Shared.props
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/staticwebassets.pack.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/refint/MyApp.Shared.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/MyApp.Shared.pdb
+/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/Debug/net10.0/ref/MyApp.Shared.dll

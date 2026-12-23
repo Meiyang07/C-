@@ -5,8 +5,12 @@ namespace ClassObjectMethods
         public string Name = "";
         public int Age;
         public string Course = "";
+
         public static int StudentCount;
-        // TODO 1: three instance fields for student details
-        // TODO 2: one static field shared by all students
+
+        public Student()
+        {
+            StudentCount++;
+        }
     }
 }

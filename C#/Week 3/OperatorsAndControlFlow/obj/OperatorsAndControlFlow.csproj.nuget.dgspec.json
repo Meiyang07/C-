@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj": {}
+    "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj": {}
   },
   "projects": {
-    "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj": {
+    "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
+        "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
         "projectName": "OperatorsAndControlFlow",
-        "projectPath": "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
+        "projectPath": "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
         "packagesPath": "/Users/mayam/.nuget/packages/",
-        "outputPath": "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/obj/",
+        "outputPath": "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mayam/.nuget/NuGet/NuGet.Config"
@@ -20,6 +20,7 @@
           "net10.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

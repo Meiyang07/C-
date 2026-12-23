@@ -1,0 +1,65 @@
+@page "/monkeys"
+
+<h1>Monkeys</h1>
+
+@if (monkeys.Count == 0)
+{
+    <p>No monkeys found</p>
+    <button class="btn btn-primary" @onclick="RestoreList">Restore list</button>
+}
+else
+{
+    <div class="row g-3 mt-1 mb-4" style="max-width: 60rem">
+        @foreach (var monkey in monkeys)
+        {
+            <div class="col-12 col-sm-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    @* Use the bundled copy offline. The original URL is the fallback. *@
+                    <img class="card-img-top" style="aspect-ratio: 1; object-fit: cover"
+                         srcset="@monkey.LocalImage" src="@monkey.Image" alt="@monkey.Name" />
+                    <div class="card-body">
+                        <h2 class="card-title h5">@monkey.Name</h2>
+                        <p class="card-text text-secondary">@monkey.Location</p>
+                    </div>
+                </article>
+            </div>
+        }
+    </div>
+    <button class="btn btn-outline-secondary" @onclick="monkeys.Clear">Clear list</button>
+}
+
+@code {
+    private List<Monkey> monkeys = CreateMonkeys();
+
+    private void RestoreList() => monkeys = CreateMonkeys();
+
+    private static List<Monkey> CreateMonkeys() =>
+    [
+        new Monkey
+        {
+            Name = "Baboon",
+            Location = "Africa & Asia",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/baboon.jpg"
+        },
+        new Monkey
+        {
+            Name = "Capuchin Monkey",
+            Location = "Central & South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/capuchin.jpg"
+        },
+        new Monkey
+        {
+            Name = "Blue Monkey",
+            Location = "Central and East Africa",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/bluemonkey.jpg"
+        }
+    ];
+
+    public class Monkey
+    {
+        public string Name { get; set; } = "";
+        public string Location { get; set; } = "";
+        public string Image { get; set; } = "";
+        public string LocalImage => "images/" + System.IO.Path.GetFileName(Image);
+    }
+}

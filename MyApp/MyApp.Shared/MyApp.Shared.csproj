@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <SupportedPlatform Include="browser" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
+  </ItemGroup>
+
+  <!-- Share the Week 7 exercise files across the native and web hosts. -->
+  <ItemGroup>
+    <Content Include="$(Week7Root)Components/Layout/NavMenu.razor" Link="Layout/NavMenu.razor" />
+    <None Include="$(Week7Root)Components/Layout/NavMenu.razor.css" Link="Layout/NavMenu.razor.css" />
+    <Content Include="$(Week7Root)Components/Pages/IntroPage.razor" Link="Pages/IntroPage.razor" />
+    <Content Include="$(Week7Root)Components/Pages/Profile.razor" Link="Pages/Profile.razor" />
+    <Content Include="$(Week7Root)Components/Pages/Monkeys.razor" Link="Pages/Monkeys.razor" />
+    <Content Include="$(Week7Root)Components/Pages/NotFound.razor" Link="Pages/NotFound.razor" />
+    <Content Include="$(Week7Root)wwwroot/lib/bootstrap/dist/css/*" ContentRoot="$(Week7Root)wwwroot/" Link="wwwroot/lib/bootstrap/dist/css/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

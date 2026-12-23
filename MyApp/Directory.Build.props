@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <Week7Root>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../C#/Week 7/MauiBlazorHybrid/'))</Week7Root>
+  </PropertyGroup>
+</Project>

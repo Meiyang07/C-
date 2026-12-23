@@ -1,0 +1,90 @@
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.staticwebassets.runtime.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.staticwebassets.endpoints.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/appsettings.Development.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/appsettings.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.staticwebassets.runtime.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.staticwebassets.endpoints.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.deps.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.runtimeconfig.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.pdb
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.pdb
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/EmbeddedAttribute.cs
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/ValidatableTypeAttribute.cs
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.csproj.AssemblyReference.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.AssemblyInfoInputs.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.AssemblyInfo.cs
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.csproj.CoreCompileInputs.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.MvcApplicationPartsAssemblyInfo.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.sourcelink.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/scopedcss/Components/Layout/ReconnectModal.razor.rz.scp.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/scopedcss/bundle/MyApp.Web.styles.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/scopedcss/projectbundle/MyApp.Web.bundle.scp.css
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/78xpgn0mze-{0}-z9cse2dgvx-z9cse2dgvx.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/w8ol8pelj8-{0}-9hsif5t8mt-9hsif5t8mt.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/hm6f2pcxs5-{0}-dwu72t6gfx-dwu72t6gfx.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/1rq45olsm5-{0}-ttqdqtqb3i-ttqdqtqb3i.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/o8en5519k0-{0}-6mjt0z8oo9-6mjt0z8oo9.gz
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.build.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.development.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/swae.build.ex.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.csproj.Up2Date
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/refint/MyApp.Web.dll
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.pdb
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.genruntimeconfig.cache
+/Users/mayam/Downloads/C- 3/MyApp/MyApp.Web/obj/Debug/net10.0/ref/MyApp.Web.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/appsettings.Development.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/appsettings.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.staticwebassets.runtime.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.staticwebassets.endpoints.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.staticwebassets.runtime.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.staticwebassets.endpoints.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.deps.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.runtimeconfig.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Web.pdb
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/bin/Debug/net10.0/MyApp.Shared.pdb
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/EmbeddedAttribute.cs
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/ValidatableTypeAttribute.cs
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.csproj.AssemblyReference.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.AssemblyInfoInputs.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.AssemblyInfo.cs
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.csproj.CoreCompileInputs.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.MvcApplicationPartsAssemblyInfo.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.sourcelink.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/scopedcss/Components/Layout/ReconnectModal.razor.rz.scp.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/scopedcss/bundle/MyApp.Web.styles.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/scopedcss/projectbundle/MyApp.Web.bundle.scp.css
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/78xpgn0mze-{0}-z9cse2dgvx-z9cse2dgvx.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/w8ol8pelj8-{0}-9hsif5t8mt-9hsif5t8mt.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/hm6f2pcxs5-{0}-dwu72t6gfx-dwu72t6gfx.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/1rq45olsm5-{0}-3stcfkg1mg-3stcfkg1mg.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/compressed/o8en5519k0-{0}-6mjt0z8oo9-6mjt0z8oo9.gz
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.build.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.development.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/swae.build.ex.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.csproj.Up2Date
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/refint/MyApp.Web.dll
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.pdb
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/MyApp.Web.genruntimeconfig.cache
+/Users/mayam/Downloads/C-/MyApp/MyApp.Web/obj/Debug/net10.0/ref/MyApp.Web.dll
