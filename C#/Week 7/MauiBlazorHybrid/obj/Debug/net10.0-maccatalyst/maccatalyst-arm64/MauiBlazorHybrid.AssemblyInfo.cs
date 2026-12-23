@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MauiBlazorHybrid")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+8403329f4d9116be1145095c3eea809d60395e50")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+ef9ab02cf894f56ff952f4b4ce3404ccac6a4dde")]
 [assembly: System.Reflection.AssemblyProductAttribute("MauiBlazorHybrid")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MauiBlazorHybrid")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

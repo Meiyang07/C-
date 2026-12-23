@@ -874,11 +874,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/MyApp.Shared.csproj",
+      "projectUniqueName": "/Users/mayam/C-/MyApp/MyApp.Shared/MyApp.Shared.csproj",
       "projectName": "MyApp.Shared",
-      "projectPath": "/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/MyApp.Shared.csproj",
+      "projectPath": "/Users/mayam/C-/MyApp/MyApp.Shared/MyApp.Shared.csproj",
       "packagesPath": "/Users/mayam/.nuget/packages/",
-      "outputPath": "/Users/mayam/Downloads/C-/MyApp/MyApp.Shared/obj/",
+      "outputPath": "/Users/mayam/C-/MyApp/MyApp.Shared/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mayam/.nuget/NuGet/NuGet.Config"

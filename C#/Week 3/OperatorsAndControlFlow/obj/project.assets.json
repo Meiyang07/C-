@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
+      "projectUniqueName": "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
       "projectName": "OperatorsAndControlFlow",
-      "projectPath": "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
+      "projectPath": "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/OperatorsAndControlFlow.csproj",
       "packagesPath": "/Users/mayam/.nuget/packages/",
-      "outputPath": "/Users/mayam/Downloads/C-/C#/Week 3/OperatorsAndControlFlow/obj/",
+      "outputPath": "/Users/mayam/C-/C#/Week 3/OperatorsAndControlFlow/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mayam/.nuget/NuGet/NuGet.Config"

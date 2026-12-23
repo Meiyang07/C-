@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mayam/Downloads/C-/C#/demo/demo.csproj": {}
+    "/Users/mayam/C-/C#/demo/demo.csproj": {}
   },
   "projects": {
-    "/Users/mayam/Downloads/C-/C#/demo/demo.csproj": {
+    "/Users/mayam/C-/C#/demo/demo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mayam/Downloads/C-/C#/demo/demo.csproj",
+        "projectUniqueName": "/Users/mayam/C-/C#/demo/demo.csproj",
         "projectName": "demo",
-        "projectPath": "/Users/mayam/Downloads/C-/C#/demo/demo.csproj",
+        "projectPath": "/Users/mayam/C-/C#/demo/demo.csproj",
         "packagesPath": "/Users/mayam/.nuget/packages/",
-        "outputPath": "/Users/mayam/Downloads/C-/C#/demo/obj/",
+        "outputPath": "/Users/mayam/C-/C#/demo/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mayam/.nuget/NuGet/NuGet.Config"

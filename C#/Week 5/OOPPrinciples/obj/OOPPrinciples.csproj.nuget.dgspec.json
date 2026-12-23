@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mayam/Downloads/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj": {}
+    "/Users/mayam/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj": {}
   },
   "projects": {
-    "/Users/mayam/Downloads/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj": {
+    "/Users/mayam/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj",
+        "projectUniqueName": "/Users/mayam/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj",
         "projectName": "OOPPrinciples",
-        "projectPath": "/Users/mayam/Downloads/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj",
+        "projectPath": "/Users/mayam/C-/C#/Week 5/OOPPrinciples/OOPPrinciples.csproj",
         "packagesPath": "/Users/mayam/.nuget/packages/",
-        "outputPath": "/Users/mayam/Downloads/C-/C#/Week 5/OOPPrinciples/obj/",
+        "outputPath": "/Users/mayam/C-/C#/Week 5/OOPPrinciples/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mayam/.nuget/NuGet/NuGet.Config"

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week-1/PersonalDetails/PersonalDetails.csproj",
+      "projectUniqueName": "/Users/mayam/C-/C#/Week-1/PersonalDetails/PersonalDetails.csproj",
       "projectName": "PersonalDetails",
-      "projectPath": "/Users/mayam/Downloads/C-/C#/Week-1/PersonalDetails/PersonalDetails.csproj",
+      "projectPath": "/Users/mayam/C-/C#/Week-1/PersonalDetails/PersonalDetails.csproj",
       "packagesPath": "/Users/mayam/.nuget/packages/",
-      "outputPath": "/Users/mayam/Downloads/C-/C#/Week-1/PersonalDetails/obj/",
+      "outputPath": "/Users/mayam/C-/C#/Week-1/PersonalDetails/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mayam/.nuget/NuGet/NuGet.Config"

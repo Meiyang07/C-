@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week 2/VariablesAndDatatypes/VariablesAndDatatypes.csproj",
+      "projectUniqueName": "/Users/mayam/C-/C#/Week 2/VariablesAndDatatypes/VariablesAndDatatypes.csproj",
       "projectName": "VariablesAndDatatypes",
-      "projectPath": "/Users/mayam/Downloads/C-/C#/Week 2/VariablesAndDatatypes/VariablesAndDatatypes.csproj",
+      "projectPath": "/Users/mayam/C-/C#/Week 2/VariablesAndDatatypes/VariablesAndDatatypes.csproj",
       "packagesPath": "/Users/mayam/.nuget/packages/",
-      "outputPath": "/Users/mayam/Downloads/C-/C#/Week 2/VariablesAndDatatypes/obj/",
+      "outputPath": "/Users/mayam/C-/C#/Week 2/VariablesAndDatatypes/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mayam/.nuget/NuGet/NuGet.Config"

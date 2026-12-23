@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week 4/ClassObjectMethods/ClassObjectMethods.csproj",
+      "projectUniqueName": "/Users/mayam/C-/C#/Week 4/ClassObjectMethods/ClassObjectMethods.csproj",
       "projectName": "ClassObjectMethods",
-      "projectPath": "/Users/mayam/Downloads/C-/C#/Week 4/ClassObjectMethods/ClassObjectMethods.csproj",
+      "projectPath": "/Users/mayam/C-/C#/Week 4/ClassObjectMethods/ClassObjectMethods.csproj",
       "packagesPath": "/Users/mayam/.nuget/packages/",
-      "outputPath": "/Users/mayam/Downloads/C-/C#/Week 4/ClassObjectMethods/obj/",
+      "outputPath": "/Users/mayam/C-/C#/Week 4/ClassObjectMethods/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mayam/.nuget/NuGet/NuGet.Config"

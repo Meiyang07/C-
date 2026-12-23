@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj": {}
+    "/Users/mayam/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj": {}
   },
   "projects": {
-    "/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj": {
+    "/Users/mayam/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj",
+        "projectUniqueName": "/Users/mayam/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj",
         "projectName": "DelegatesAndLINQ",
-        "projectPath": "/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj",
+        "projectPath": "/Users/mayam/C-/C#/Week 6/DelegatesAndLINQ/DelegatesAndLINQ.csproj",
         "packagesPath": "/Users/mayam/.nuget/packages/",
-        "outputPath": "/Users/mayam/Downloads/C-/C#/Week 6/DelegatesAndLINQ/obj/",
+        "outputPath": "/Users/mayam/C-/C#/Week 6/DelegatesAndLINQ/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mayam/.nuget/NuGet/NuGet.Config"
